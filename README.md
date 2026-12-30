@@ -1,14 +1,17 @@
 # Roblox Starter Templates
 
-Open-source collection of lightweight Luau scripts, UI helpers, and starter templates for Roblox Studio. Built to help solo and beginner developers prototype faster without writing core systems from scratch.
+Open-source collection of lightweight, modular Luau scripts, UI helpers, and starter templates for Roblox Studio. Built to help solo and beginner developers prototype faster without reinventing core systems.
 
 ## What's Inside
-- `ServerScriptService/Leaderstats.lua` — simple coins/points leaderstats setup
-- More modular mechanics (economy loops, UI controllers, remote templates) coming soon.
+- `ServerScriptService/Leaderstats.lua` — Simple coins/points leaderstats setup
+- `ServerScriptService/DataStoreManager.lua` — Auto-saving player progress with DataStores
+- `ReplicatedStorage/CoinPickupModule.lua` — Smooth floating & rotating coin pickup system
+- `StarterGui/MenuController.lua` — Client UI manager for smooth sliding/pop-up screens
 
 ## How to Use
-1. Copy the scripts into the matching services in Roblox Studio (`ServerScriptService`, `StarterGui`, `ReplicatedStorage`).
-2. Adjust values inside the config table at the top of each script.
+1. Copy the scripts into matching services in Roblox Studio (`ServerScriptService`, `ReplicatedStorage`, `StarterGui`).
+2. Tweak config variables at the top of scripts.
+3. For `DataStoreManager`, make sure to enable "Enable Studio Access to API Services" in Game Settings.
 
 ## License
 MIT
